@@ -11,3 +11,8 @@ count.txt
 
 clean-arch
 clean-arch/*
+
+.vscode/
+.vscode/*
+
+.vscode/settings.json
